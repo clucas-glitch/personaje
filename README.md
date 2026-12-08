@@ -37,3 +37,18 @@ El panel permite personalizar diferentes características de los portales:
 La interacción más importante es el paso de la mano a través de los portales. Cada uno puede aportar una textura diferente, permitiendo que el personaje conserve visualmente elementos de los espacios que ha recorrido.
 
 **Idea central:** cada lugar por el que pasa la mano deja algo de sí mismo en ella.
+## Estructura
+- `index.html`: contenido HTML (título, frase, panel)
+- `src/style.css`: estilos y **paleta única** (variables `--lime`, `--pink`, etc.)
+- `src/config.js`: constantes con nombre (rangos, suavizado, cámara, portales, mano)
+- `src/utils.js`: `normalize()`, `map()`, `clamp()`, `lerp()`, `damp()`
+- `src/shaders.js`: GLSL de portales, mano y lupa
+- `src/main.js`: escena. Los eventos solo guardan el estado del mouse en `input`; el `loop` lo lee y anima.
+
+## Cómo responde al mouse (map + suavizado)
+El mouse se normaliza a -1..1 y se suaviza con `damp()` (independiente del fps). Después, `map()` lo convierte a rangos contenidos:
+- rotación de la mano (±0.9 rad en yaw, ±0.6 en pitch)
+- posición de la cámara o del objeto según el modo
+- dirección de la luz del material
+- desplazamiento del texto HTML (±14 px)
+- posición de la lupa
