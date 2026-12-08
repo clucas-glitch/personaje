@@ -30,7 +30,7 @@ const DEF=[
  {ty:1,a:'#0d0d0f',b:'#2b2b30',c:'#ffffff',th:.2,fq:2.6,sp:0,al:.95},
  {ty:2,a:'#ff8fc4',b:'#ffe94a',c:'#ff5a1f',th:.3,fq:1.5,sp:.3,al:.95},
  {ty:0,a:'#2a5bd7',b:'#7bd0ff',c:'#e7ff3b',th:.35,fq:3,sp:.8,al:.92},
- {ty:3,a:'#1747c9',b:'#d8ecff',c:'#ffffff',th:.3,fq:2,sp:.4,al:.9},
+ {ty:3,a:'#46ad2d',b:'#d8ecff',c:'#ffffff',th:.3,fq:2,sp:.4,al:.9},
  {ty:2,a:'#ff9ad0',b:'#f6b6d9',c:'#ffffff',th:.3,fq:1.2,sp:.2,al:.95}];
 const pv=`varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
 const pf=NOISE+`varying vec2 vUv;uniform vec3 uA,uB,uC;uniform float uTh,uFq,uT,uType,uAl,uPulse;
