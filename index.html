@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Portales — hero 3D interactivo</title>
+<meta name="claude:search" content="Landing interactiva en Three.js: un personaje 3D que mira al cursor atraviesa portales de textura procedural (curvas de nivel, rejilla, degradados, nubes) y queda marcado con su textura. Incluye lupa, tres modos de mouse y panel para editar color, grosor y frecuencia. Estética de collage editorial con grano.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</head><body>
+<canvas id="c"></canvas>
+<div class="hero"><h1>Cruza.<br>Quédate<br>marcado.</h1><p>Mueve el mouse: el personaje te mira. Rueda del mouse para avanzar. Cada portal deja un parche de su textura.</p></div>
+<div id="hud">Sin marcas todavía</div>
+<div id="ui"><h2 id="tg"><span>Ajustes</span><span>±</span></h2><div class="b">
+<div class="modes"><button data-m="0" class="on">1 · Cámara</button><button data-m="1">2 · Asomar</button><button data-m="2">3 · Mover</button></div>
+<div class="row"><label>Portal</label><select id="sel"></select></div>
+<div class="row"><label>Textura</label><select id="ty"><option value="0">Curvas</option><option value="1">Rejilla</option><option value="2">Degradado</option><option value="3">Nubes</option></select></div>
+<div class="row"><label>Color A</label><input type="color" id="ca"><label style="flex-basis:50px">B</label><input type="color" id="cb"><label style="flex-basis:50px">Línea</label><input type="color" id="cc"></div>
+<div class="row"><label>Grosor</label><input type="range" id="th" min=".04" max=".8" step=".01"></div>
+<div class="row"><label>Frecuencia</label><input type="range" id="fq" min=".6" max="6" step=".05"></div>
+<div class="row"><label>Velocidad</label><input type="range" id="sp" min="0" max="2" step=".05"></div>
+<div class="row"><label>Opacidad</label><input type="range" id="al" min=".3" max="1" step=".01"></div>
+<hr>
+<div class="row"><label>Lupa</label><input type="checkbox" id="lo" checked><label style="flex-basis:50px">Auto</label><input type="checkbox" id="au" checked></div>
+<div class="row"><label>Tamaño</label><input type="range" id="ls" min="70" max="200" value="120"></div>
+<div class="row"><label>Zoom</label><input type="range" id="lz" min="1.5" max="4" step=".1" value="2.4"></div>
+<button id="rs" style="width:100%;margin-top:6px">Borrar marcas del personaje</button>
+</div></div>
+<script type="module" src="/src/main.js"></script>
+</body></html>
